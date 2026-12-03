@@ -4,9 +4,6 @@ Simulación en PLECS de rectificadores monofásicos (diodos y tiristores), conve
 
 Modelado y análisis dinámico en **PLECS** de una cadena completa de conversión de potencia: rectificación monofásica (no controlada y controlada por fase), etapa elevadora CC/CC (Boost) y accionamiento electromecánico de una máquina de corriente continua de excitación independiente bajo carga mecánica constante.
 
-## Arquitectura del Sistema
-
-
 
 ## Arquitectura del Sistema
 
@@ -52,3 +49,9 @@ Modelado y análisis dinámico en **PLECS** de una cadena completa de conversió
 
 ## Herramientas Utilizadas
 * **PLECS:** Modelado circuital, conmutación de semiconductores y simulación electromecánica.
+
+## Contexto Académico y Autoría
+
+Proyecto desarrollado por **Leticia Zapata Acevedo** en el marco de la asignatura **EL4111 – Conversión de la Energía y Sistemas Eléctricos** (Primavera 2026), dictada por el **Departamento de Ingeniería Eléctrica (DIE), Facultad de Ciencias Físicas y Matemáticas (FCFM), Universidad de Chile**.
+
+* **Objetivo:** Validar mediante simulación dinámica el diseño, los límites operativos y el acoplamiento electromecánico entre etapas rectificadoras CA/CC, convertidores conmutados CC/CC y máquinas de corriente continua.
