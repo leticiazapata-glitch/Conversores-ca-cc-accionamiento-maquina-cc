@@ -8,9 +8,11 @@ Modelado y análisis dinámico en **PLECS** de una cadena completa de conversió
 
 
 
-1. **Etapa CA/CC (Rectificación Monofásica):** Red de $220\text{ V}_{\text{rms}}$, $50\text{ Hz}$ sobre carga resistiva ( $R = 50\,\Omega$ ) y enlace capacitivo ( $C_{DC} = 10\text{ mF}$ ).
-2. **Etapa CC/CC (Conversor Boost):** Elevación de tensión ( $L = 10\text{ mH}$, $C = 1000\,\mu\text{F}$, $f_s = 10\text{ kHz}$, $D = 0{,}25$ ) en modo de conducción continua (CCM).
-3. **Carga Electromecánica (Máquina CC):** Máquina de excitación independiente ( $400\text{ V}$, $5{,}5\text{ kW}$, $1500\text{ rpm}$, campo alimentado a $50\text{ V}$ con $I_f = 0{,}5\text{ A}$ ) sometida a un torque resistente constante $T_L = 10\text{ N}\cdot\text{m}$.
+## Arquitectura del Sistema
+
+1. **Etapa CA/CC (Rectificación Monofásica):** Red de 220 V<sub>rms</sub>, 50 Hz sobre carga resistiva ($R = 50\,\Omega$) y enlace capacitivo ($C_{DC} = 10\text{ mF}$).
+2. **Etapa CC/CC (Conversor Boost):** Elevación de tensión ($L = 10\text{ mH}$, $C = 1000\,\mu\text{F}$, $f_s = 10\text{ kHz}$, $D = 0{,}25$) en modo de conducción continua (CCM).
+3. **Carga Electromecánica (Máquina CC):** Máquina de excitación independiente ($400\text{ V}$, $5{,}5\text{ kW}$, $1500\text{ rpm}$, campo alimentado a $50\text{ V}$ con $I_f = 0{,}5\text{ A}$) sometida a un torque resistente constante $T_L = 10\text{ N}\cdot\text{m}$.
 
 ![Esquema del sistema integrado](images/esquema_integrado.png)
 
