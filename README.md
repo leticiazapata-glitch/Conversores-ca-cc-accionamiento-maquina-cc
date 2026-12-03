@@ -1,9 +1,6 @@
-# Conversores-ca-cc-accionamiento-maquina-cc
-Simulación en PLECS de rectificadores monofásicos (diodos y tiristores), conversor elevador Boost y accionamiento de una máquina CC de excitación independiente.
 # Simulación de Sistemas de Conversión CA/CC y CC/CC para Accionamiento de Máquina CC
 
 Modelado y análisis dinámico en **PLECS** de una cadena completa de conversión de potencia: rectificación monofásica (no controlada y controlada por fase), etapa elevadora CC/CC (Boost) y accionamiento electromecánico de una máquina de corriente continua de excitación independiente bajo carga mecánica constante.
-
 
 ## Arquitectura del Sistema
 
@@ -11,7 +8,9 @@ Modelado y análisis dinámico en **PLECS** de una cadena completa de conversió
 2. **Etapa CC/CC (Conversor Boost):** Elevación de tensión ($L = 10\text{ mH}$, $C = 1000\,\mu\text{F}$, $f_s = 10\text{ kHz}$, $D = 0{,}25$) en modo de conducción continua (CCM).
 3. **Carga Electromecánica (Máquina CC):** Máquina de excitación independiente ($400\text{ V}$, $5{,}5\text{ kW}$, $1500\text{ rpm}$, campo alimentado a $50\text{ V}$ con $I_f = 0{,}5\text{ A}$) sometida a un torque resistente constante $T_L = 10\text{ N}\cdot\text{m}$.
 
-![Esquema del sistema integrado](images/esquema_integrado.png)
+<p align="center">
+  <img src="images/esquema_integrado.png" width="75%" alt="Esquema del sistema integrado" />
+</p>
 
 ---
 
@@ -27,13 +26,17 @@ Modelado y análisis dinámico en **PLECS** de una cadena completa de conversió
 
 ### 2. Conversor Boost ($V_s = 300\text{ V} \rightarrow V_o = 400\text{ V}$)
 
-![Esquema del conversor Boost](images/esquema_boost.png)
+<p align="center">
+  <img src="images/esquema_boost.png" width="60%" alt="Esquema del conversor Boost" />
+</p>
 
 * **Punto nominal ($D = 0{,}25$, $f_s = 10\text{ kHz}$):** Tensión de salida estabilizada en $400\text{ V}$ ($\Delta V_o = 0{,}10\text{ V}$) y corriente media de inductor $I_L \approx 5{,}33\text{ A}$ ($\Delta i_L = 0{,}75\text{ A}$).
 * **Sensibilidad paramétrica:** Variar el ciclo de trabajo ($D \in \{0{,}25; 0{,}40; 0{,}50\}$) ajusta la ganancia estática ($400\text{ V}, 500\text{ V}, 600\text{ V}$), mientras que variar la frecuencia de conmutación ($f_s \in \{2\text{ kHz}, 10\text{ kHz}, 50\text{ kHz}\}$) atenúa inversamente el rizado sin alterar los valores medios.
 
-![Tensión de salida del Boost en punto nominal](images/Vm2boost_nominal.png)
-![Corriente del inductor del Boost en punto nominal](images/Am1_boost_nominal.png)
+<p align="center">
+  <img src="images/Vm2boost_nominal.png" width="46%" alt="Tensión de salida del Boost en punto nominal" />
+  <img src="images/Am1_boost_nominal.png" width="46%" alt="Corriente del inductor del Boost en punto nominal" />
+</p>
 
 ### 3. Sistema Integrado y Arranque de la Máquina CC
 
@@ -43,11 +46,14 @@ Modelado y análisis dinámico en **PLECS** de una cadena completa de conversió
   * Salida del Boost / armadura en **$V_o \approx 408\text{–}410\text{ V}$** e **$I_L \approx 5{,}5\text{ A}$**.
   * Balance de potencia: potencia eléctrica entregada a armadura $P_{\text{conv}} \approx 1{,}71\text{ kW}$ frente a potencia mecánica útil $P_{\text{mec}} \approx 1{,}67\text{ kW}$ ($\omega_m \approx 1592\text{ rpm}$), explicando la diferencia por pérdidas en cobre de armadura ($21{,}0\text{ W}$) y fricción viscosa ($27{,}8\text{ W}$).
 
-![Tensión del enlace DC durante el arranque y régimen permanente](images/Vm1arranque_cc.png)
-![Tensión de salida del Boost y armadura de la máquina CC](images/Varranque_cc.png)
-![Corriente de entrada del Boost durante el arranque](images/Iarranque_cc.png)
+<p align="center">
+  <img src="images/Vm1arranque_cc.png" width="32%" alt="Tensión del enlace DC durante el arranque y régimen permanente" />
+  <img src="images/Varranque_cc.png" width="32%" alt="Tensión de salida del Boost y armadura de la máquina CC" />
+  <img src="images/Iarranque_cc.png" width="32%" alt="Corriente de entrada del Boost durante el arranque" />
+</p>
 
 ## Herramientas Utilizadas
+
 * **PLECS:** Modelado circuital, conmutación de semiconductores y simulación electromecánica.
 
 ## Contexto Académico y Autoría
